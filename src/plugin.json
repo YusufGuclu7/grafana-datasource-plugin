@@ -1,0 +1,38 @@
+{
+  "$schema": "https://raw.githubusercontent.com/grafana/grafana/master/docs/sources/developers/plugins/plugin.schema.json",
+  "type": "datasource",
+  "name": "Yusuf Güçlü Data Source",
+  "id": "yusufguclu-datasource",
+  "metrics": true,
+  "backend": false,
+  "executable": "",
+  "info": {
+    "description": "Advanced Web Programming Final Project - AI-Powered REST API Data Source with Time-Series Support",
+    "author": {
+      "name": "Yusuf Güçlü",
+      "url": "https://github.com/yusufguclu"
+    },
+    "keywords": ["datasource", "api", "rest", "ai", "timeseries"],
+    "logos": {
+      "small": "img/logo.svg",
+      "large": "img/logo.svg"
+    },
+    "links": [
+      {
+        "name": "GitHub",
+        "url": "https://github.com/yusufguclu/grafana-datasource"
+      },
+      {
+        "name": "License",
+        "url": "https://github.com/yusufguclu/grafana-datasource/blob/master/LICENSE"
+      }
+    ],
+    "screenshots": [],
+    "version": "1.0.0",
+    "updated": "2026-01-04"
+  },
+  "dependencies": {
+    "grafanaDependency": ">=9.0.0",
+    "plugins": []
+  }
+}
