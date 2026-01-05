@@ -30,3 +30,5 @@ coverage/
 
 # Grafana
 data/
+*.mp4
+*.zip
